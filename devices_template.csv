@@ -1,0 +1,5 @@
+﻿site,site_name,hostname,ip,device_type,enabled,note
+001,本店,HONTEN-RT01,192.0.2.1,,1,本店ルータ
+001,本店,HONTEN-SW01,192.0.2.2,ios,1,
+002,梅田店,UMEDA-SW01,192.0.2.11,c1300,1,C1300
+002,梅田店,UMEDA-SW02,192.0.2.12,auto,0,撤去予定のため対象外

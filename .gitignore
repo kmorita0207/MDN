@@ -1,0 +1,5 @@
+# 実データ・取得結果はリポジトリに入れない
+devices.csv
+output/
+__pycache__/
+*.pyc
