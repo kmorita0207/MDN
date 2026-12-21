@@ -1,0 +1,27 @@
+# 取得するコマンドの定義
+#   [ios]   : Username: でログインする機器(IOSルータ/Catalystスイッチ)
+#   [c1300] : User Name: でログインする機器(Catalyst C1200/C1300)
+# 1行に1コマンド。'#' で始まる行は無視。上から順に実行し、
+# 1コマンド = 1ファイル(ホスト名_コマンド.txt)で保存します。
+# ルータで interfaces status / vlan brief など未対応のコマンドは
+# 「警告」としてログに出ますが、他のコマンドの取得は続行します。
+
+[ios]
+show version
+show inventory
+show running-config
+show ip interface brief
+show interfaces status
+show vlan brief
+show cdp neighbors
+show cdp neighbors detail
+
+[c1300]
+show version
+show inventory
+show running-config
+show ip interface
+show interfaces status
+show vlan
+show cdp neighbors
+show cdp neighbors detail
